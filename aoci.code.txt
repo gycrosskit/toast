@@ -4,7 +4,7 @@
 .gitattributes[FC3T]: F:规定文本检出为 LF，维持 AOCI 字节指纹可复查 | R:- | A:- | S:-
 .gitignore[FC3T]: F:忽略本地构建、原生工具缓存和机器相关 MCP 配置 | R:- | A:- | S:-
 AGENTS.md[SG6S]: F:规定组件评审及索引维护，列出 Overlay 和 legacy 提示的 owner 与时序边界 | R:code:README.md | A:aoci_rules,aoci_overview,aoci_maintain | S:旧 dismiss 不影响新消息；页面销毁不能取消其他页面的原生 presenter
-CHANGELOG.md[SV4T]: F:记录Maven、Git Pod与OHPM候选及发布差异 | R:code:README.md,code:docs/开发与验证.md | A:- | S:HAR1.0.3仅降最低API并保留dev的Renderer精确依赖
+CHANGELOG.md[SV4T]: F:按精确版本标题记录Maven Pod与OHPM候选和发布差异 | R:code:README.md,code:docs/开发与验证.md | A:- | S:HAR1.0.3保留dev精确Renderer依赖，版本标题须可被发布门禁识别
 GycToastNative.podspec[FV6T]: F:从 native 版本标签声明最低 iOS 15 的 Core 和 Kuikly 两个 CocoaPods subspec | R:code:Package.swift,code:iosApp/Sources/GycToastKuikly/GycToastModule.swift | A:GycToastNative/Core,GycToastNative/Kuikly | S:默认 Core；只有 Kuikly subspec 依赖协同的 Renderer
 LICENSE[SS2M]: F:保留组件源码的 Apache 2.0 许可 | R:- | A:- | S:-
 Package.swift[FV5T]: F:用 Swift 5.9 声明 iOS 15+ presenter 的 SPM 产品 | R:code:GycToastNative.podspec,code:iosApp/Sources/GycToastNative/ToastPresenter.swift | A:GycToastNative | S:SPM 只包含 presenter，不安装 Kuikly Native Module
@@ -63,7 +63,7 @@ oh-package.json5[FV3T]: F:声明 Harmony 工程的 OHPM 模型版本和空根依
 hvigor-config.json5[FV3T]: F:设置 Harmony 工程的 Hvigor 模型版本和空执行/调试配置 | R:code:ohos/hvigorfile.ts | A:- | S:-
 
 ===/Users/guoyang/.codex/worktrees/aoci-toast/toast/ohos/toast-native/===
-CHANGELOG.md[SV4T]: F:记录原生HAR候选与历史版本的分发边界 | R:code:ohos/toast-native/oh-package.json5 | A:- | S:1.0.3保留dev精确Renderer2.29.1，区别于旧HAR范围
+CHANGELOG.md[SV4T]: F:用精确版本标题记录原生HAR候选与历史分发边界 | R:code:ohos/toast-native/oh-package.json5 | A:- | S:1.0.3保留Renderer2.29.1；版本后须空格或行尾以通过归档门禁
 Index.ets[EU5T]: F:公开 ArkTS presenter 与 Kuikly Toast Module 的包入口 | R:code:ohos/toast-native/src/main/ets/GycToastPresenter.ets,code:ohos/toast-native/src/main/ets/GycToastModule.ets | A:- | S:-
 LICENSE[SS2M]: F:随 Harmony HAR 分发自有源码的 Apache 2.0 许可 | R:code:ohos/toast-native/oh-package.json5 | A:- | S:-
 README.md[SU5T]: F:说明API20 HAR候选安装及ArkTS presenter宿主接线 | R:code:ohos/toast-native/Index.ets,code:docs/接入指南.md | A:- | S:新消息替换旧消息，原生展示不随页面销毁
