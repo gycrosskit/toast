@@ -4,11 +4,11 @@
 .gitattributes[FC3T]: F:规定文本检出为 LF，维持 AOCI 字节指纹可复查 | R:- | A:- | S:-
 .gitignore[FC3T]: F:忽略本地构建、原生工具缓存和机器相关 MCP 配置 | R:- | A:- | S:-
 AGENTS.md[SG6S]: F:规定组件评审及索引维护，列出 Overlay 和 legacy 提示的 owner 与时序边界 | R:code:README.md | A:aoci_rules,aoci_overview,aoci_maintain | S:旧 dismiss 不影响新消息；页面销毁不能取消其他页面的原生 presenter
-CHANGELOG.md[SV4T]: F:记录 Maven、Git Pod 和 OHPM 的候选、发布及历史版本差异 | R:code:README.md,code:docs/开发与验证.md | A:- | S:-
+CHANGELOG.md[SV4T]: F:按精确版本标题记录Maven Pod与OHPM候选和发布差异 | R:code:README.md,code:docs/开发与验证.md | A:- | S:HAR1.0.3保留dev精确Renderer依赖，版本标题须可被发布门禁识别
 GycToastNative.podspec[FV6T]: F:从 native 版本标签声明最低 iOS 15 的 Core 和 Kuikly 两个 CocoaPods subspec | R:code:Package.swift,code:iosApp/Sources/GycToastKuikly/GycToastModule.swift | A:GycToastNative/Core,GycToastNative/Kuikly | S:默认 Core；只有 Kuikly subspec 依赖协同的 Renderer
 LICENSE[SS2M]: F:保留组件源码的 Apache 2.0 许可 | R:- | A:- | S:-
 Package.swift[FV5T]: F:用 Swift 5.9 声明 iOS 15+ presenter 的 SPM 产品 | R:code:GycToastNative.podspec,code:iosApp/Sources/GycToastNative/ToastPresenter.swift | A:GycToastNative | S:SPM 只包含 presenter，不安装 Kuikly Native Module
-README.md[SG7S]: F:提供 Toast Overlay 与 legacy 原生接入、发布坐标和验证入口 | R:code:docs/接入指南.md,code:docs/功能与平台差异.md | A:MessageHost,MessageOverlayState | S:Overlay 由页面持有，原生提示归共享 presenter；当前产物移除 CMP
+README.md[SG7S]: F:提供Toast Overlay及legacy接入、各渠道版本与验证入口 | R:code:docs/接入指南.md,code:docs/功能与平台差异.md | A:MessageHost,MessageOverlayState | S:页面持有Overlay而原生提示归共享presenter；HAR候选不代发Maven或Pod
 build.gradle.kts[FV6T]: F:统一版本、Maven 许可与 staging 配置，并声明构建插件 | R:code:gradle/libs.versions.toml,code:toast-core/build.gradle.kts,code:toast-kuikly/build.gradle.kts | A:GROUP,VERSION | S:-
 gradle.properties[FV3T]: F:设置 Gradle JVM 参数与 AndroidX、非传递 R | R:- | A:- | S:-
 gradlew[XV3S]: F:在 POSIX 环境发现 Java 并运行 Gradle Wrapper | R:code:gradle/wrapper/gradle-wrapper.properties | A:- | S:-
@@ -32,10 +32,10 @@ strings.xml[FL3T]: F:提供示例应用名称、按钮和提示文案 | R:- | A:
 
 ===/Users/guoyang/.codex/worktrees/aoci-toast/toast/docs/===
 RC迁移说明.md[SV4T]: F:记录历史 CMP 剥离、旧消费者迁移与 RC 渠道边界 | R:code:README.md,code:docs/功能与平台差异.md | A:- | S:-
-功能与平台差异.md[SU7T]: F:描述 Kuikly 三端 Overlay 和 Native 提示矩阵、SDK要求与验收状态 | R:code:README.md,code:docs/接入指南.md | A:- | S:厂商 SDK 接线已核对与设备验收各自记录
+功能与平台差异.md[SU7T]: F:描述三端Overlay和Native提示矩阵及SDK与验收边界 | R:code:README.md,code:docs/接入指南.md | A:- | S:HAR最低API20与target API22分开；厂商接线核对不代替设备验收
 完整源码审查.md[SQ4T]: F:记录 2026-10-05 历史自有源码逐文件检查范围及未运行的重验证 | R:code:docs/功能与平台差异.md | A:- | S:-
-开发与验证.md[SV6S]: F:维护单平台编译、版本候选、本地 Maven 检查和消费证据入口 | R:code:README.md,code:scripts/build.sh | A:- | S:-
-接入指南.md[SU6T]: F:按 Android/iOS/OHOS 说明原生和 KuiklyCompose 安装与 host 生命周期 | R:code:README.md,code:docs/功能与平台差异.md | A:- | S:状态随 Host 终止且不能复用；厂商 Kotlin 工具链要匹配 OHOS KLIB
+开发与验证.md[SV6S]: F:维护单平台编译、候选版本及轻量和消费验收入口 | R:code:README.md,code:scripts/build.sh | A:- | S:HAR最低API需核对生成产物，SDK作业由受管入口调度
+接入指南.md[SU6T]: F:说明三端原生与KuiklyCompose安装和host生命周期 | R:code:README.md,code:docs/功能与平台差异.md | A:- | S:状态随Host终止不可复用；接口API版本不能证明HAR设备兼容
 跨端行为候选.md[SU4T]: F:保存 0.1.4/0.1.5 的 Overlay 跨端历史、文字布局修复和当时验收边界 | R:code:docs/功能与平台差异.md | A:- | S:-
 
 ===/Users/guoyang/.codex/worktrees/aoci-toast/toast/gradle/===
@@ -55,7 +55,7 @@ ToastPresenter.swift[IU9S]: F:在 iOS 主线程以独立非 key UIWindow 展示�
 app.json5[FV3T]: F:声明 Harmony 工程包标识、默认应用版本和资源引用 | R:code:ohos/build-profile.json5 | A:- | S:-
 
 ===/Users/guoyang/.codex/worktrees/aoci-toast/toast/ohos/===
-build-profile.json5[FV6T]: F:将 ToastNative 纳入默认 HarmonyOS 产品并设定目标与兼容 API 22 | R:code:ohos/toast-native/build-profile.json5,code:ohos/toast-native/src/main/module.json5 | A:- | S:-
+build-profile.json5[FV6T]: F:为ToastNative声明最低API20的Harmony产品 | R:code:ohos/toast-native/build-profile.json5,code:ohos/toast-native/src/main/module.json5 | A:- | S:target保持API22，只降低compatible
 hvigorfile.ts[FV3T]: F:注册工程级 Hvigor appTasks | R:code:ohos/toast-native/hvigorfile.ts | A:- | S:-
 oh-package.json5[FV3T]: F:声明 Harmony 工程的 OHPM 模型版本和空根依赖 | R:code:ohos/toast-native/oh-package.json5 | A:- | S:-
 
@@ -63,13 +63,13 @@ oh-package.json5[FV3T]: F:声明 Harmony 工程的 OHPM 模型版本和空根依
 hvigor-config.json5[FV3T]: F:设置 Harmony 工程的 Hvigor 模型版本和空执行/调试配置 | R:code:ohos/hvigorfile.ts | A:- | S:-
 
 ===/Users/guoyang/.codex/worktrees/aoci-toast/toast/ohos/toast-native/===
-CHANGELOG.md[SV4T]: F:记录原生 HAR 版本及当前私库交付状态 | R:code:ohos/toast-native/oh-package.json5 | A:- | S:-
+CHANGELOG.md[SV4T]: F:用精确版本标题记录原生HAR候选与历史分发边界 | R:code:ohos/toast-native/oh-package.json5 | A:- | S:1.0.3保留Renderer2.29.1；版本后须空格或行尾以通过归档门禁
 Index.ets[EU5T]: F:公开 ArkTS presenter 与 Kuikly Toast Module 的包入口 | R:code:ohos/toast-native/src/main/ets/GycToastPresenter.ets,code:ohos/toast-native/src/main/ets/GycToastModule.ets | A:- | S:-
 LICENSE[SS2M]: F:随 Harmony HAR 分发自有源码的 Apache 2.0 许可 | R:code:ohos/toast-native/oh-package.json5 | A:- | S:-
-README.md[SU5T]: F:说明私有 OHPM 安装与 ArkTS presenter 的宿主接入 | R:code:ohos/toast-native/Index.ets,code:docs/接入指南.md | A:- | S:-
+README.md[SU5T]: F:说明API20 HAR候选安装及ArkTS presenter宿主接线 | R:code:ohos/toast-native/Index.ets,code:docs/接入指南.md | A:- | S:新消息替换旧消息，原生展示不随页面销毁
 build-profile.json5[FV3T]: F:声明 HAR 使用 stageMode 和默认 HarmonyOS 目标 | R:code:ohos/build-profile.json5 | A:- | S:-
 hvigorfile.ts[FV3T]: F:为 ToastNative 注册 Hvigor harTasks | R:code:ohos/hvigorfile.ts | A:- | S:-
-oh-package.json5[FV6T]: F:声明可发布 HAR 的 OHPM 名称、版本、入口及 Renderer 依赖 | R:code:ohos/toast-native/Index.ets | A:@gycrosskit/toast-native | S:依赖声明为 @kuikly-open/render 2.29.1，独立于 Maven 版本
+oh-package.json5[FV6T]: F:声明toast-native 1.0.3公开入口和Renderer依赖 | R:code:ohos/toast-native/Index.ets | A:@gycrosskit/toast-native | S:Renderer精确2.29.1，版本独立于Maven
 
 ===/Users/guoyang/.codex/worktrees/aoci-toast/toast/ohos/toast-native/src/main/ets/===
 GycToastModule.ets[IU7T]: F:解析 Kuikly 异步 show 消息并从当前控制器取得 Ability Context | R:code:ohos/toast-native/src/main/ets/GycToastPresenter.ets,code:ohos/toast-native/Index.ets | A:GycToastModule.call,GycToastModule.MODULE_NAME | S:onDestroy 只停本页转发，展示由共享 presenter 接管
@@ -93,7 +93,7 @@ package-maven.sh[OV7T]: F:在独占 staging 校验两个 Maven 产品及其变�
 kuikly-module.cjs[TU6T]: F:转译实际 ArkTS 模块并模拟迟到回执、替换和销毁 | R:code:ohos/toast-native/src/main/ets/GycToastModule.ets,code:ohos/toast-native/src/main/ets/GycToastPresenter.ets | A:TYPESCRIPT_PATH | S:模拟验证与实际 HarmonyOS 展示分别验收
 test_jitpack_install.py[TV5T]: F:用合成冻结归档验证正常安装和收据、路径及摘要拒绝 | R:code:jitpack-install.sh | A:- | S:-
 test_metadata.py[TV5T]: F:验证空资源转发清理、含真实文件的归档拒绝及摘要重算 | R:code:scripts/jitpack-metadata.py | A:PublicationContracts | S:零字节文件也属于真实资源，和非空文件一样在写入前拒绝
-test_no_cmp.py[TV6S]: F:核验 CMP 退出后只发布两个产品，保留 Kuikly Compose 与 core 依赖 | R:code:toast-core/build.gradle.kts,code:toast-kuikly/build.gradle.kts,code:scripts/check-maven.py | A:NoCmpContract | S:-
+test_no_cmp.py[TV6S]: F:核验CMP退出、两个Maven产品及独立HAR版本和Kuikly依赖 | R:code:toast-core/build.gradle.kts,code:toast-kuikly/build.gradle.kts,code:scripts/check-maven.py | A:NoCmpContract | S:发布元数据探针不证明SDK或设备行为
 test_release_candidate.py[TV4T]: F:检查本轮 Maven 与原生渠道的版本对齐及发布边界 | R:code:README.md,code:GycToastNative.podspec | A:- | S:-
 
 ===/Users/guoyang/.codex/worktrees/aoci-toast/toast/toast-core/===
