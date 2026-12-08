@@ -1,7 +1,7 @@
 {
   "version": 1,
   "created_at": "2026-11-19T08:46:01Z",
-  "updated_at": "2026-11-19T09:27:45Z",
+  "updated_at": "2026-12-08T02:50:06Z",
   "files": {
     ".gitattributes": {
       "role": "index",
@@ -23,9 +23,9 @@
     },
     "CHANGELOG.md": {
       "role": "index",
-      "sha256": "4e3d00e6aa3adabf8377ebddb29f9a91d104aec8eae1fc54541b7897e61288fe",
-      "size": 2521,
-      "normalized_sha256": "4e3d00e6aa3adabf8377ebddb29f9a91d104aec8eae1fc54541b7897e61288fe"
+      "sha256": "9ae9fb19fd34500d4079899a6ae9a5f862e9c84419a5a24ebdbf27f06420fd0c",
+      "size": 2951,
+      "normalized_sha256": "9ae9fb19fd34500d4079899a6ae9a5f862e9c84419a5a24ebdbf27f06420fd0c"
     },
     "GycToastNative.podspec": {
       "role": "index",
@@ -47,9 +47,9 @@
     },
     "README.md": {
       "role": "index",
-      "sha256": "719a99de0174fd57676d3dbf5d0f1ff018f2cb49266da9219a3fa2116ed9af9d",
-      "size": 7816,
-      "normalized_sha256": "719a99de0174fd57676d3dbf5d0f1ff018f2cb49266da9219a3fa2116ed9af9d"
+      "sha256": "d58e2674b5c6725f3b36beada9368616bdab769888f7938649b6b2585ee35e99",
+      "size": 7953,
+      "normalized_sha256": "d58e2674b5c6725f3b36beada9368616bdab769888f7938649b6b2585ee35e99"
     },
     "androidApp/build.gradle.kts": {
       "role": "index",
@@ -77,9 +77,9 @@
     },
     "aoci.code.txt": {
       "role": "index",
-      "sha256": "d8afb13747b246e75d033e3d4a3e8139c45d8042c0692cd6e21154cc5aa266d8",
-      "size": 21317,
-      "normalized_sha256": "d8afb13747b246e75d033e3d4a3e8139c45d8042c0692cd6e21154cc5aa266d8"
+      "sha256": "73ab0c47a3d2138fd88d1bfaa0a99a73464c3d2716ec3d486910ed80314dad84",
+      "size": 21493,
+      "normalized_sha256": "73ab0c47a3d2138fd88d1bfaa0a99a73464c3d2716ec3d486910ed80314dad84"
     },
     "aoci.meta.txt": {
       "role": "index",
@@ -107,9 +107,9 @@
     },
     "docs/功能与平台差异.md": {
       "role": "index",
-      "sha256": "481076282ab7a0f7117f955a3437b7707429b9d122c5927dc5190260f672399f",
-      "size": 10330,
-      "normalized_sha256": "481076282ab7a0f7117f955a3437b7707429b9d122c5927dc5190260f672399f"
+      "sha256": "096bc5013bd2c14362fa1c5f00009d659aa8fb57400d5953e06d2ff13e14f905",
+      "size": 10386,
+      "normalized_sha256": "096bc5013bd2c14362fa1c5f00009d659aa8fb57400d5953e06d2ff13e14f905"
     },
     "docs/完整源码审查.md": {
       "role": "index",
@@ -119,15 +119,15 @@
     },
     "docs/开发与验证.md": {
       "role": "index",
-      "sha256": "b67203c65bce511c26b35d757ba53febef8445ddfc16ffeea42b46bb21103cd6",
-      "size": 11435,
-      "normalized_sha256": "b67203c65bce511c26b35d757ba53febef8445ddfc16ffeea42b46bb21103cd6"
+      "sha256": "977b0704887d415965f87468a9bc5585c1ec8d7b91eedfebb6b9ed53ff5829f6",
+      "size": 11874,
+      "normalized_sha256": "977b0704887d415965f87468a9bc5585c1ec8d7b91eedfebb6b9ed53ff5829f6"
     },
     "docs/接入指南.md": {
       "role": "index",
-      "sha256": "4c1bfdf8225ad3750e6e2c67fc7f5dec500b489bb41c65353d9dddfe5910963b",
-      "size": 6004,
-      "normalized_sha256": "4c1bfdf8225ad3750e6e2c67fc7f5dec500b489bb41c65353d9dddfe5910963b"
+      "sha256": "0a072010f8e55ebace9e02f51d2635f7b0116ae04024bc4658ae45b2ae6982aa",
+      "size": 6063,
+      "normalized_sha256": "0a072010f8e55ebace9e02f51d2635f7b0116ae04024bc4658ae45b2ae6982aa"
     },
     "docs/跨端行为候选.md": {
       "role": "index",
@@ -208,9 +208,9 @@
     },
     "ohos/build-profile.json5": {
       "role": "index",
-      "sha256": "06a262c2170e8f9f002ada9a4bcc526c48bfbd23fabc4ad612ce982b52944e69",
+      "sha256": "c42c3ed052f5534ba53717efcd218ff62926d3fbc73144b9bacc98921f25c194",
       "size": 336,
-      "normalized_sha256": "06a262c2170e8f9f002ada9a4bcc526c48bfbd23fabc4ad612ce982b52944e69"
+      "normalized_sha256": "c42c3ed052f5534ba53717efcd218ff62926d3fbc73144b9bacc98921f25c194"
     },
     "ohos/hvigor/hvigor-config.json5": {
       "role": "index",
@@ -232,9 +232,9 @@
     },
     "ohos/toast-native/CHANGELOG.md": {
       "role": "index",
-      "sha256": "cb07210eb152a501bff7077be2e7ad8c3d2b2d68afe14180cf19162fa66207ec",
-      "size": 1179,
-      "normalized_sha256": "cb07210eb152a501bff7077be2e7ad8c3d2b2d68afe14180cf19162fa66207ec"
+      "sha256": "766dc4ab528bfad393ffe70bcb0ade0150de0b5836127c717f0642f26177aeed",
+      "size": 1609,
+      "normalized_sha256": "766dc4ab528bfad393ffe70bcb0ade0150de0b5836127c717f0642f26177aeed"
     },
     "ohos/toast-native/Index.ets": {
       "role": "index",
@@ -250,9 +250,9 @@
     },
     "ohos/toast-native/README.md": {
       "role": "index",
-      "sha256": "05250c70e9df2ab8977b364f3be3b52164ee0b290bec9bdc8aceae2faba1c37a",
-      "size": 1550,
-      "normalized_sha256": "05250c70e9df2ab8977b364f3be3b52164ee0b290bec9bdc8aceae2faba1c37a"
+      "sha256": "ed4b833101e73df859ef3809b0844b398c81f8f443d9807e7c3f6e0eb0feb03e",
+      "size": 1705,
+      "normalized_sha256": "ed4b833101e73df859ef3809b0844b398c81f8f443d9807e7c3f6e0eb0feb03e"
     },
     "ohos/toast-native/build-profile.json5": {
       "role": "index",
@@ -268,9 +268,9 @@
     },
     "ohos/toast-native/oh-package.json5": {
       "role": "index",
-      "sha256": "527f9a2ce643b3bb7fa1a92b51cde1b46f96bc0d4ce440f29968ca21ddc990d4",
+      "sha256": "2e4cc4f8de4fc1f0ae59a2dc32494b760af53cbcb9d593a60b634f222a6758df",
       "size": 388,
-      "normalized_sha256": "527f9a2ce643b3bb7fa1a92b51cde1b46f96bc0d4ce440f29968ca21ddc990d4"
+      "normalized_sha256": "2e4cc4f8de4fc1f0ae59a2dc32494b760af53cbcb9d593a60b634f222a6758df"
     },
     "ohos/toast-native/src/main/ets/GycToastModule.ets": {
       "role": "index",
@@ -376,9 +376,9 @@
     },
     "tests/test_no_cmp.py": {
       "role": "index",
-      "sha256": "c5eb5b8d34c0f52d5f0603154515bc443fea2fe1e5c4762a469c5e0800be5ca7",
+      "sha256": "f1501cb0a204c774ec26de9ac38135d95ee605e7db9f52de02c5625eea0233af",
       "size": 8547,
-      "normalized_sha256": "c5eb5b8d34c0f52d5f0603154515bc443fea2fe1e5c4762a469c5e0800be5ca7"
+      "normalized_sha256": "f1501cb0a204c774ec26de9ac38135d95ee605e7db9f52de02c5625eea0233af"
     },
     "tests/test_release_candidate.py": {
       "role": "index",

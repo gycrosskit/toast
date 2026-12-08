@@ -1,5 +1,11 @@
 # Changelog
 
+## HAR 1.0.3（候选，尚未发布）
+
+- 最低 HarmonyOS 兼容版本降至 API20（6.0.0），target 保持 API22（6.0.2）；原生提示、替换与生命周期行为保持。
+- 保留 dev 已有的 Renderer 精确 `2.29.1` 依赖，区别于旧 HAR 的 `^2.29.1` 范围，避免安装时隐式升级。
+- Maven 与 iOS Git Pod 保持当前版本及发布状态；SDK、产物最低版本与精确消费须独立验证。
+
 ## Native/HAR 1.0.2
 
 - iOS Git Pod 使用 `native-1.0.2`，HAR/OHPM 使用 `har-1.0.2`；Maven 保留 `1.0.1`，不重发未修改的 KMP 产物。
