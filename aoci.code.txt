@@ -3,7 +3,7 @@
 ===/Users/guoyang/.codex/worktrees/aoci-toast/toast/===
 .gitattributes[FC3T]: F:规定文本检出为 LF，维持 AOCI 字节指纹可复查 | R:- | A:- | S:-
 .gitignore[FC3T]: F:忽略本地构建、原生工具缓存和机器相关 MCP 配置 | R:- | A:- | S:-
-AGENTS.md[SG6S]: F:规定组件评审及索引维护，列出 Overlay 和 legacy 提示的 owner 与时序边界 | R:code:README.md | A:aoci_rules,aoci_overview,aoci_maintain | S:旧 dismiss 不影响新消息；页面销毁不能取消其他页面的原生 presenter
+AGENTS.md[SG6T]: F:区分自动评审和专项任务，约束 Overlay 与原生提示的时序、归属及 AOCI 维护 | R:code:README.md | A:aoci_rules,aoci_overview,aoci_maintain | S:旧 dismiss 不能清掉后继消息，同文案重发须独立计时，页面销毁不能关闭其他页面的进程级提示
 CHANGELOG.md[SV4T]: F:按精确版本标题记录Maven Pod与OHPM候选和发布差异 | R:code:README.md,code:docs/开发与验证.md | A:- | S:HAR1.0.3保留dev精确Renderer依赖，版本标题须可被发布门禁识别
 GycToastNative.podspec[FV6T]: F:从 native 版本标签声明最低 iOS 15 的 Core 和 Kuikly 两个 CocoaPods subspec | R:code:Package.swift,code:iosApp/Sources/GycToastKuikly/GycToastModule.swift | A:GycToastNative/Core,GycToastNative/Kuikly | S:默认 Core；只有 Kuikly subspec 依赖协同的 Renderer
 LICENSE[SS2M]: F:保留组件源码的 Apache 2.0 许可 | R:- | A:- | S:-
