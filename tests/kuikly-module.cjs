@@ -28,7 +28,7 @@ function load(name, dependencies) {
   const context = { windowStage: { getMainWindowSync: () => ({
     getUIContext: () => ({ getPromptAction: () => prompt })
   }) } };
-  const { GycToastPresenter } = load('GycToastPresenter', {});
+  const { GycToastPresenter } = load('GycToastPresenter', { '@kit.BasicServicesKit': { deviceInfo: { sdkApiVersion: 18 } } });
   let destroyed = 0;
   const { GycToastModule } = load('GycToastModule', {
     './GycToastPresenter': { GycToastPresenter },
@@ -87,5 +87,19 @@ function load(name, dependencies) {
   opens[3].finish(3);
   await flush();
   recovery.onDestroy();
+  for (const sdkApiVersion of [14, 17]) {
+    const old = load('GycToastPresenter', { '@kit.BasicServicesKit': { deviceInfo: { sdkApiVersion } } });
+    const displayed = [];
+    const legacy = { windowStage: { getMainWindowSync: () => ({
+      getUIContext: () => ({ getPromptAction: () => ({ showToast: opts => displayed.push({ ...opts }) }) })
+    }) } };
+    const presenter = old.GycToastPresenter.shared;
+    presenter.show(legacy, 'discard');
+    presenter.show(legacy, ' latest ', true);
+    await flush();
+    presenter.show(legacy, 'next');
+    await flush();
+    assert.deepEqual(displayed, [{ message: 'latest', duration: 3500 }, { message: 'next', duration: 2000 }]);
+  }
   console.log('Toast bridge/presenter: malformed input, durations, late open replacement and destroyed-page ownership passed');
 })().catch(error => { console.error(error); process.exitCode = 1; });

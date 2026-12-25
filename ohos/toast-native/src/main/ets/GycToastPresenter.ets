@@ -1,7 +1,8 @@
 import { common } from '@kit.AbilityKit';
+import { deviceInfo } from '@kit.BasicServicesKit';
 import { PromptAction } from '@kit.ArkUI';
 
-/** 进程共用 presenter；UIAbility 主线程调用，串行关闭旧提示并展示最新请求。 */
+/** 进程共用 presenter；UIAbility 主线程调用，串行展示最新请求，API 18 起可主动关闭旧提示。 */
 export class GycToastPresenter {
   /** 进程唯一入口，各宿主共用。 */
   static readonly shared: GycToastPresenter = new GycToastPresenter();
@@ -25,19 +26,25 @@ export class GycToastPresenter {
     this.pending = this.pending.catch(() => {}).then(async () => {
       if (request !== this.generation) return;
       const prompt = context.windowStage.getMainWindowSync().getUIContext().getPromptAction();
-      if (this.activeId !== null && this.activePrompt !== null) {
-        try { this.activePrompt.closeToast(this.activeId); } catch (_) { /* already expired */ }
-        this.activeId = null;
-        this.activePrompt = null;
+      const duration = longDuration ? 3500 : 2000;
+      if (deviceInfo.sdkApiVersion >= 18) {
+        if (this.activeId !== null && this.activePrompt !== null) {
+          try { this.activePrompt.closeToast(this.activeId); } catch (_) { /* already expired */ }
+          this.activeId = null;
+          this.activePrompt = null;
+        }
+        if (request !== this.generation) return;
+        const id = await prompt.openToast({ message: text, duration });
+        if (request !== this.generation) {
+          try { prompt.closeToast(id); } catch (_) { /* already expired */ }
+          return;
+        }
+        this.activeId = id;
+        this.activePrompt = prompt;
+      } else {
+        // API 14–17 没有 Toast ID，只能合并尚未交给系统的请求。
+        prompt.showToast({ message: text, duration });
       }
-      if (request !== this.generation) return;
-      const id = await prompt.openToast({ message: text, duration: longDuration ? 3500 : 2000 });
-      if (request !== this.generation) {
-        try { prompt.closeToast(id); } catch (_) { /* already expired */ }
-        return;
-      }
-      this.activeId = id;
-      this.activePrompt = prompt;
     }).catch(() => {});
   }
 }
