@@ -1,7 +1,7 @@
 {
   "version": 1,
   "created_at": "2026-11-19T08:46:01Z",
-  "updated_at": "2026-12-14T10:34:14Z",
+  "updated_at": "2026-12-24T12:12:30Z",
   "files": {
     ".gitattributes": {
       "role": "index",
@@ -23,9 +23,9 @@
     },
     "CHANGELOG.md": {
       "role": "index",
-      "sha256": "50753cab7f5c7fc0251c145a0f607d63a6609ff1b9d46ab2b8fb52b4c765e1e4",
-      "size": 2952,
-      "normalized_sha256": "50753cab7f5c7fc0251c145a0f607d63a6609ff1b9d46ab2b8fb52b4c765e1e4"
+      "sha256": "2f8c611ae0e51e6bd966f0cd72a9c0d2fb84776dfeb4fc2be3fc761021b81610",
+      "size": 3209,
+      "normalized_sha256": "2f8c611ae0e51e6bd966f0cd72a9c0d2fb84776dfeb4fc2be3fc761021b81610"
     },
     "GycToastNative.podspec": {
       "role": "index",
@@ -47,9 +47,9 @@
     },
     "README.md": {
       "role": "index",
-      "sha256": "d58e2674b5c6725f3b36beada9368616bdab769888f7938649b6b2585ee35e99",
-      "size": 7953,
-      "normalized_sha256": "d58e2674b5c6725f3b36beada9368616bdab769888f7938649b6b2585ee35e99"
+      "sha256": "7a878943d6b21855958ba1d6d64e888e29429d15424a5b3e2a25edbb433f8175",
+      "size": 8074,
+      "normalized_sha256": "7a878943d6b21855958ba1d6d64e888e29429d15424a5b3e2a25edbb433f8175"
     },
     "androidApp/build.gradle.kts": {
       "role": "index",
@@ -77,9 +77,9 @@
     },
     "aoci.code.txt": {
       "role": "index",
-      "sha256": "120083c4aa48a3d693a9e178e919ee66ccc97710b41770e32765a1d77769ddcb",
-      "size": 21603,
-      "normalized_sha256": "120083c4aa48a3d693a9e178e919ee66ccc97710b41770e32765a1d77769ddcb"
+      "sha256": "42ebae89919578a8f64fef04b11cab32d793a002822d67ea89125ccfd17ca77d",
+      "size": 21732,
+      "normalized_sha256": "42ebae89919578a8f64fef04b11cab32d793a002822d67ea89125ccfd17ca77d"
     },
     "aoci.meta.txt": {
       "role": "index",
@@ -107,9 +107,9 @@
     },
     "docs/功能与平台差异.md": {
       "role": "index",
-      "sha256": "096bc5013bd2c14362fa1c5f00009d659aa8fb57400d5953e06d2ff13e14f905",
-      "size": 10386,
-      "normalized_sha256": "096bc5013bd2c14362fa1c5f00009d659aa8fb57400d5953e06d2ff13e14f905"
+      "sha256": "588478785040a38bbb212635a2899ef5486f1401978e6a369ccaf0464bd32ca8",
+      "size": 10370,
+      "normalized_sha256": "588478785040a38bbb212635a2899ef5486f1401978e6a369ccaf0464bd32ca8"
     },
     "docs/完整源码审查.md": {
       "role": "index",
@@ -119,15 +119,15 @@
     },
     "docs/开发与验证.md": {
       "role": "index",
-      "sha256": "977b0704887d415965f87468a9bc5585c1ec8d7b91eedfebb6b9ed53ff5829f6",
+      "sha256": "9bc270966f1663437580d8941fddb64e3539b3df44d97cffca147342c600660b",
       "size": 11874,
-      "normalized_sha256": "977b0704887d415965f87468a9bc5585c1ec8d7b91eedfebb6b9ed53ff5829f6"
+      "normalized_sha256": "9bc270966f1663437580d8941fddb64e3539b3df44d97cffca147342c600660b"
     },
     "docs/接入指南.md": {
       "role": "index",
-      "sha256": "0a072010f8e55ebace9e02f51d2635f7b0116ae04024bc4658ae45b2ae6982aa",
-      "size": 6063,
-      "normalized_sha256": "0a072010f8e55ebace9e02f51d2635f7b0116ae04024bc4658ae45b2ae6982aa"
+      "sha256": "9e0400dc965da1d3e4f29d78df4e19b33ac3e3ce365f3b3a3ed6b1a331a95ace",
+      "size": 6143,
+      "normalized_sha256": "9e0400dc965da1d3e4f29d78df4e19b33ac3e3ce365f3b3a3ed6b1a331a95ace"
     },
     "docs/跨端行为候选.md": {
       "role": "index",
@@ -208,9 +208,9 @@
     },
     "ohos/build-profile.json5": {
       "role": "index",
-      "sha256": "c42c3ed052f5534ba53717efcd218ff62926d3fbc73144b9bacc98921f25c194",
+      "sha256": "8252f1691c8f0f182402a77adb880134bb82af606c3dc57967e164b2adea531f",
       "size": 336,
-      "normalized_sha256": "c42c3ed052f5534ba53717efcd218ff62926d3fbc73144b9bacc98921f25c194"
+      "normalized_sha256": "8252f1691c8f0f182402a77adb880134bb82af606c3dc57967e164b2adea531f"
     },
     "ohos/hvigor/hvigor-config.json5": {
       "role": "index",
@@ -232,9 +232,9 @@
     },
     "ohos/toast-native/CHANGELOG.md": {
       "role": "index",
-      "sha256": "c15869713e728130d8715e58a234fbdd9e58b98d79ed55b4e415d107cdc23d64",
-      "size": 1610,
-      "normalized_sha256": "c15869713e728130d8715e58a234fbdd9e58b98d79ed55b4e415d107cdc23d64"
+      "sha256": "9a98db6a59fb2ae18e2dfeb1a13e75654fb9f580bc878fc0318e8a72a5d970c3",
+      "size": 1867,
+      "normalized_sha256": "9a98db6a59fb2ae18e2dfeb1a13e75654fb9f580bc878fc0318e8a72a5d970c3"
     },
     "ohos/toast-native/Index.ets": {
       "role": "index",
@@ -250,9 +250,9 @@
     },
     "ohos/toast-native/README.md": {
       "role": "index",
-      "sha256": "ed4b833101e73df859ef3809b0844b398c81f8f443d9807e7c3f6e0eb0feb03e",
-      "size": 1705,
-      "normalized_sha256": "ed4b833101e73df859ef3809b0844b398c81f8f443d9807e7c3f6e0eb0feb03e"
+      "sha256": "abf9282cc31208e161d4fe34d4d0e3d7126737941c4dcd71e9763312bf61cc28",
+      "size": 1799,
+      "normalized_sha256": "abf9282cc31208e161d4fe34d4d0e3d7126737941c4dcd71e9763312bf61cc28"
     },
     "ohos/toast-native/build-profile.json5": {
       "role": "index",
@@ -268,9 +268,9 @@
     },
     "ohos/toast-native/oh-package.json5": {
       "role": "index",
-      "sha256": "2e4cc4f8de4fc1f0ae59a2dc32494b760af53cbcb9d593a60b634f222a6758df",
+      "sha256": "ac24fba6b49ef3eba2bb7d4f97336a93dcb5d4335849b8bbe510d651e76da634",
       "size": 388,
-      "normalized_sha256": "2e4cc4f8de4fc1f0ae59a2dc32494b760af53cbcb9d593a60b634f222a6758df"
+      "normalized_sha256": "ac24fba6b49ef3eba2bb7d4f97336a93dcb5d4335849b8bbe510d651e76da634"
     },
     "ohos/toast-native/src/main/ets/GycToastModule.ets": {
       "role": "index",
@@ -280,9 +280,9 @@
     },
     "ohos/toast-native/src/main/ets/GycToastPresenter.ets": {
       "role": "index",
-      "sha256": "7c3c38137b632921a039397cf069d83c934ef384101927d90039f33e87879720",
-      "size": 1939,
-      "normalized_sha256": "7c3c38137b632921a039397cf069d83c934ef384101927d90039f33e87879720"
+      "sha256": "144e35c6a5c7dd707acb2a51f75ddfcb6f1c4dac2fa3ba658f205bd71392765e",
+      "size": 2265,
+      "normalized_sha256": "144e35c6a5c7dd707acb2a51f75ddfcb6f1c4dac2fa3ba658f205bd71392765e"
     },
     "ohos/toast-native/src/main/module.json5": {
       "role": "index",
@@ -358,9 +358,9 @@
     },
     "tests/kuikly-module.cjs": {
       "role": "index",
-      "sha256": "9a13699589609b96d5fb108084d7be9789feed83600cae40933004db3f512f29",
-      "size": 3483,
-      "normalized_sha256": "9a13699589609b96d5fb108084d7be9789feed83600cae40933004db3f512f29"
+      "sha256": "b694ba1d71e7b1f478199891c0f158478661e8544f27630828b030c8bb7d326e",
+      "size": 4232,
+      "normalized_sha256": "b694ba1d71e7b1f478199891c0f158478661e8544f27630828b030c8bb7d326e"
     },
     "tests/test_jitpack_install.py": {
       "role": "index",
@@ -376,9 +376,9 @@
     },
     "tests/test_no_cmp.py": {
       "role": "index",
-      "sha256": "f1501cb0a204c774ec26de9ac38135d95ee605e7db9f52de02c5625eea0233af",
+      "sha256": "5851cd34d345b772adf809d127e396f66a70e2b4d8945f806e2a3bcda68dec03",
       "size": 8547,
-      "normalized_sha256": "f1501cb0a204c774ec26de9ac38135d95ee605e7db9f52de02c5625eea0233af"
+      "normalized_sha256": "5851cd34d345b772adf809d127e396f66a70e2b4d8945f806e2a3bcda68dec03"
     },
     "tests/test_release_candidate.py": {
       "role": "index",

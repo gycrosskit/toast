@@ -1,5 +1,7 @@
 # GY CrossKit Toast
 
+API 14–17 使用 showToast，提交前合并请求，已显示的提示由系统关闭。API 18 起可主动替换。
+
 新版 Maven 发布由 Jenkins 生成同版本归档、`source-receipt.json` 和 `SHA256SUMS`。JitPack 核对标签来源、归档尺寸和摘要后安装同一份制品。历史发布按原版本 Tag 复验。
 
 Kuikly 由宿主统一选择版本；组件构建基线、允许范围及消费验证边界见[功能与平台差异](docs/功能与平台差异.md#kuikly-版本与宿主选择)。
@@ -20,7 +22,7 @@ KuiklyCompose Android/iOS/OHOS 的 `MessageHost`、CompositionLocal、Compose co
 | --- | --- | --- |
 | Android | Overlay用`toast-kuikly`；legacy用`toast` | API 24+ |
 | iOS | Overlay用`toast-kuikly`；legacy用KMP bridge+`GycToastNative`或Swift/Pod | iOS 15+，Swift tools 5.9（原生包） |
-| HarmonyOS | Overlay用`toast-kuikly`；legacy用Module+`toast-native` HAR或ArkTS | 本轮 HAR `1.0.3` 候选最低 API20、target API22；`openToast/closeToast` API 本身从 API 18 提供 |
+| HarmonyOS | Overlay用`toast-kuikly`；legacy用Module+`toast-native` HAR或ArkTS | 本轮 HAR `1.0.4` 候选最低 API14、target API22；`openToast/closeToast` API 本身从 API 18 提供 |
 
 KMP 使用 Kotlin `2.2.21-1.0.0`，Kuikly 使用 `2.29.1-2.0.21-ohos`。`toast-core/` 的 Gradle 模块名及公开 Maven artifact 为 `toast`。
 
@@ -53,10 +55,10 @@ commonMain.dependencies {
 
 iOS 在 Xcode 的 Package Dependencies 添加 `https://github.com/gycrosskit/toast.git`，候选发布后选择精确 Tag `1.0.2`，产品 `GycToastNative`；SPM 消费须独立核验。CocoaPods 使用独立的 `native-1.0.2` Tag，见接入指南。
 
-本轮 HarmonyOS HAR `1.0.3` 候选最低 API20（6.0.0），target 保持 API22（6.0.2），尚未发布；Maven 与 Git Pod 的版本及发布状态保持上文。配置私有 Registry 后按精确版本安装，SDK/产物/消费另验：
+本轮 HarmonyOS HAR `1.0.4` 候选最低 API14（5.0.2），target 保持 API22（6.0.2），尚未发布；Maven 与 Git Pod 的版本及发布状态保持上文。配置私有 Registry 后按精确版本安装，SDK/产物/消费另验：
 
 ```sh
-ohpm install @gycrosskit/toast-native@1.0.3
+ohpm install @gycrosskit/toast-native@1.0.4
 ```
 
 旧稳定 `0.1.2` 有 Git tag、JitPack Maven 和 OHPM 包，未补写旧 Release。历史 `1.0.0` 的 Swift Package 和 Git Pod 已分别完成独立真实原生消费：公开 API 编译及动态消费者/framework 最终链接均通过，产物为 arm64/x86_64 iOS Simulator Mach-O。SPM 锁定发布提交，Git Pod framework 版本为 1.0.0；这两个渠道单独验收，不以 KMP framework 链接代替。 该历史结果不代表本轮 `1.0.2` 已通过。

@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.4
+
+- HarmonyOS HAR 候选（未发布）。最低兼容版本调整为 HarmonyOS 5.0.2（API 14），目标版本保持 API 22。API 14–17 使用 showToast，提交前合并请求，已显示的提示由系统关闭。API 18 起可主动替换。
+
 ## 1.0.3 （HAR 候选，尚未发布）
 
 - 最低 HarmonyOS 兼容版本降至 API20（6.0.0），target 保持 API22（6.0.2）；原生提示、替换与生命周期行为保持。
